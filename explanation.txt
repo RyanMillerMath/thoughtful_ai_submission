@@ -1,0 +1,6 @@
+Solution: streams file, groups by (claim_id,status_code), builds graphs, uses DFS with backtracking to find simple cycles, tracks max length.
+O(V*(V+E)) per graph.
+Optimizations: O(1) cycle lookup via dict vs O(n) indices list, skips graphs with <2 edges.
+Pros: Handles ~11M lines in ~1 min.
+Cons: May find same cycle multiple times.
+Future: SCC decomposition to reduce redundant exploration.
